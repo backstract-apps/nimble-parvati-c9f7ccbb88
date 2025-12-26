@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: nimble-parvati-c9f7ccbb88-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: nimble-parvati-c9f7ccbb88
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
